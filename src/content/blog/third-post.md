@@ -1,16 +1,29 @@
 ---
-title: 'Third post'
-description: 'Lorem ipsum dolor sit amet'
-pubDate: 'Jul 22 2022'
-heroImage: '../../assets/blog-placeholder-2.jpg'
+title: 'EDS124BR Letter'
+description: 'EDS124BR Letter'
+pubDate: 'Jul 22 2025'
+heroImage: '../../assets/rainbow-house.png'
+tags: ['#education', '#letter', '#CSE124BR']
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
+Dear to whom it may concern,
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
+I am writing to discuss the importance of expanding access to computer science (CS) education in our school. I would like to see more CS classes offered and taught by well-prepared teachers in classrooms full of students representative of our student body, including girls, Latinx students, Black students, and low-income students. Additionally I would like to ask that we host a computer science workshop during lunch to students who may be interested in the topics. I think that by providing this time we can teach students about potential jobs in computing and provide them a space to learn more. 
+Computer science is a critical subject; from computational thinking, creativity, and problem-solving, the skills learned will prepare our students to engage fully in society and thrive in the evolving job market. We must take bold steps to ensure that all of our students are sufficiently prepared for college, careers, and community participation.
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
+Shockingly, the majority of California’s students still do not have access to CS education. Students of color, girls, and students from low-income families are less likely to have access to and participation in CS classes. Here in our school, only of 0% students are enrolled in computer science, and only none of them have access.
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
+Our students deserve better. We need to take bold action to ensure they have access to a rigorous computer science education that prepares them for their future—regardless of race, gender, geography, or economic background.
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+Not sure where to begin? Our CS Equity Guide has everything you need to know to get started, from integrating CS into existing classes to adding CS as a new subject in your school or district.
+Need to know how to prepare teachers to teach CS in K12? Mark the Summer of CS on your professional development calendar. Each year in June, teachers of all grades come together to learn about equity-minded curriculums currently used across California through a series of workshops.
+Wondering how CS fits into the curriculum? You can use the CS Strategic Implementation Plan as a roadmap.
+Not sure how to bring parents and students on board? Host a Family Code Night to give parents/families/caretakers and potential CS students hands-on experience.
+I’ve attached a visual that could be helpful to display in the counselor office and could help students learn about and gain interest in computer science.
+
+Personally, I would love to be able to help with this program starting up. In my school, the availability of a computer science class encouraged me to pursue a degree in computer science and my hope is that by offering this class to students they may also be inspired to pursue computer science. 
+For more information about bringing CS to your school, and to see how our community compares to others in the state, please visit CSforCA.org
+
+
+Sincerely,
+Anon
